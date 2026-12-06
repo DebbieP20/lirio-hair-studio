@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* Lirio Hair Studio: soft and elegant, different from LOGICYN and Café Nogal on purpose. */
+@theme {
+  --color-shell: #fffaf7;
+  --color-blush: #f6e3e1;
+  --color-rose: #c97c86;
+  --color-plum: #5b2a4a;
+  --color-plum-dark: #44203a;
+  --color-ink: #3a2a33;
+  --color-muted: #6e5b64;
+
+  --font-sans: var(--font-jost), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-shell text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif font-semibold text-balance;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-plum;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
