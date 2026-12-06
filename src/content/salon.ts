@@ -82,7 +82,7 @@ const text = {
       } as Record<ServiceId, string>,
       minutes: "min",
     },
-    gallery: { eyebrow: "Gallery", title: "Recent looks" },
+    gallery: { eyebrow: "Gallery", title: "From the studio" },
     booking: {
       eyebrow: "Book",
       title: "Book an appointment",
@@ -168,7 +168,7 @@ const text = {
       } as Record<ServiceId, string>,
       minutes: "min",
     },
-    gallery: { eyebrow: "Galería", title: "Looks recientes" },
+    gallery: { eyebrow: "Galería", title: "Desde el estudio" },
     booking: {
       eyebrow: "Reservar",
       title: "Reserva tu cita",
