@@ -1,7 +1,8 @@
 import type { StaticImageData } from "next/image";
 import copperWaves from "@/assets/photos/copper-waves.webp";
-import curling from "@/assets/photos/curling.webp";
+import balayageWaves from "@/assets/photos/balayage-waves.webp";
 import highlights from "@/assets/photos/highlights.webp";
+import mensBlowdry from "@/assets/photos/mens-blowdry.webp";
 import salonPhoto from "@/assets/photos/salon.webp";
 import tools from "@/assets/photos/tools.webp";
 
@@ -21,9 +22,12 @@ export const photos: Partial<Record<PhotoSlot, { image: StaticImageData; alt: { 
     credit: "Daniel",
   },
   about: {
-    image: curling,
-    alt: { en: "A stylist creating soft curls with a curling iron.", es: "Una estilista haciendo ondas suaves con una tenaza." },
-    credit: "Giorgio Trovato",
+    image: balayageWaves,
+    alt: {
+      en: "Two women seen from behind, with soft balayage waves in blonde and honey tones.",
+      es: "Dos mujeres de espaldas, con ondas suaves de balayage en tonos rubios y miel.",
+    },
+    credit: "Yovanka Loria Salon",
   },
   gallery1: {
     image: highlights,
@@ -39,6 +43,11 @@ export const photos: Partial<Record<PhotoSlot, { image: StaticImageData; alt: { 
     image: tools,
     alt: { en: "Hands holding up brushes, scissors and a color brush.", es: "Manos sosteniendo cepillos, tijeras y una brocha de tinte." },
     credit: "Adam Winger",
+  },
+  gallery4: {
+    image: mensBlowdry,
+    alt: { en: "A stylist blow-drying a man's short haircut.", es: "Un estilista secando un corte corto de caballero." },
+    credit: "Delfina Pan",
   },
 };
 
